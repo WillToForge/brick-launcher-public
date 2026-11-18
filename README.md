@@ -1,5 +1,9 @@
 # Brick
 
+<p align="center">
+  <img src="images/four-screens.png" width="100%" alt="Four Brick screens on a Galaxy S25-sized phone: the sleep screen with the clock and 5 in the digest; the digest glance card; the digest as one line per person or thing, with an urgent favourite's missed call at the top; and a spoken answer from Ask. Below each panel are the seven keys">
+</p>
+
 **A home screen for Android that turns a smartphone into a calm, sleep-first device:** a
 monochrome panel, seven keys, and an AI layer that waits until you ask. It runs on any phone with
 Android 8.0 or newer, so an old phone from a drawer can be the Brick.
@@ -31,6 +35,9 @@ The ideas behind it: pull, never push; finite by default; hands before eyes; peo
 - **Ask**: one short answer from Mistral, Anthropic, or any OpenAI-compatible endpoint. The key
   stays on the phone.
 - **The quiet switch** at the top sets the phone's real Do not disturb mode.
+
+<sub>Brick's own screens at Galaxy S25 size, rendered from the app's code with made-up
+notifications.</sub>
 
 ## Two phones
 
@@ -92,7 +99,7 @@ Designed by Will Douglas and built with AI coding assistants (Claude Code and Gi
 
 ## What is in this repository
 
-This is the project's public face, not its source. It holds this page and the licence. The code,
+This is the project's public face, not its source. It holds this page, its picture and the licence. The code,
 the tests and the design documents are kept in a private repository. All rights are reserved; see
 [LICENSE](LICENSE).
 
