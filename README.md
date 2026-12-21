@@ -1,12 +1,12 @@
-# Brick
+# Bollard
 
 <p align="center">
-  <img src="images/four-screens.png" width="100%" alt="Four Brick screens on a Galaxy S25-sized phone: the sleep screen with the clock and 5 in the digest; the digest glance card; the digest as one line per person or thing, with an urgent favourite's missed call at the top; and a spoken answer from Ask. Below each panel are the seven keys">
+  <img src="images/four-screens.png" width="100%" alt="Four Bollard screens on a Galaxy S25-sized phone: the sleep screen with the clock and 5 in the digest; the digest glance card; the digest as one line per person or thing, with an urgent favourite's missed call at the top; and a spoken answer from Ask. Below each panel are the seven keys">
 </p>
 
 **A home screen for Android that turns a smartphone into a calm, sleep-first device:** a
 monochrome panel, seven keys, and an AI layer that waits until you ask. It runs on any phone with
-Android 8.0 or newer, so an old phone from a drawer can be the Brick.
+Android 8.0 or newer, so an old phone from a drawer can be the Bollard.
 
 The ideas behind it: pull, never push; finite by default; hands before eyes; people, not feeds.
 
@@ -16,12 +16,12 @@ The ideas behind it: pull, never push; finite by default; hands before eyes; peo
 | --- | --- | --- |
 | ▲ ▼ (or the volume keys) | Scroll; on the sleep screen, flip glance cards | |
 | Navi | Open, select, done | |
-| back | Back | Every app, plus Brick settings |
+| back | Back | Every app, plus Bollard settings |
 | note | Type a note | Speak a note |
 | ask | Type a question | Speak a question; the answer is read aloud |
 | call | Your favourites, then the dialpad | |
 
-- **The digest.** Brick reads every notification and folds them into one line per person or thing:
+- **The digest.** Bollard reads every notification and folds them into one line per person or thing:
   a group chat is one line, a favourite is one line across every app, and a feed's three hundred
   posts are a few lines. Everything except favourites can be held off the phone's own shade until
   you choose to look.
@@ -36,12 +36,12 @@ The ideas behind it: pull, never push; finite by default; hands before eyes; peo
   stays on the phone.
 - **The quiet switch** at the top sets the phone's real Do not disturb mode.
 
-<sub>Brick's own screens at Galaxy S25 size, rendered from the app's code with made-up
+<sub>Bollard's own screens at Galaxy S25 size, rendered from the app's code with made-up
 notifications.</sub>
 
 ## Two phones
 
-The bigger aim is to carry a small, clean Brick for a whole day and leave the main phone at home,
+The bigger aim is to carry a small, clean Bollard for a whole day and leave the main phone at home,
 without anyone who needs you failing to reach you.
 
 ```mermaid
@@ -50,7 +50,7 @@ flowchart LR
     N[Notifications] --> R{Break-glass rules}
     R --> D[Digest]
   end
-  subgraph pocket["Carried Brick"]
+  subgraph pocket["Carried Bollard"]
     A[Alert: who, never what]
     P[Digest, pulled when you look]
   end
@@ -61,9 +61,9 @@ flowchart LR
 
 - The main phone sends one short push when someone breaks through. It says who and through which
   app, never what they wrote, and it can be sealed so the push server never sees who either.
-- The carried Brick pulls the digest when you unlock it or open the digest, over a private
+- The carried Bollard pulls the digest when you unlock it or open the digest, over a private
   network. It is never pushed.
-- A heartbeat tells the Brick the main phone is still there; if it goes quiet, the Brick says so.
+- A heartbeat tells the Bollard the main phone is still there; if it goes quiet, the Bollard says so.
 - A small Wear OS app and a fitness-band buzz are being tried for carrying a break-glass alert to
   the wrist.
 
@@ -78,13 +78,13 @@ flowchart LR
   step can look only at the unsure cases, and can raise one but never hold anything back.
 - **Simulated users.** Ten scripted personas (a family favourite, a group chat, feed apps flooding,
   calls and alarms, odd notifications, Ask against a fake model, voice with no speech service)
-  press Brick's real keys on Android 15 and Android 10 emulators, with fake apps posting the
+  press Bollard's real keys on Android 15 and Android 10 emulators, with fake apps posting the
   notifications, and report what broke.
 - **Model output is never trusted.** Summaries are kept only if they are shorter than the message,
   hold no link or address, and show no prompt-injection phrasing; a hostile model's line found on a
   real phone was fixed and retested the same day.
 - **Safe if lost.** The phone-to-phone server answers only the private network and locks out
-  repeated wrong tokens; a signed command can lock, ring or wipe a lost Brick; and a CI test refuses
+  repeated wrong tokens; a signed command can lock, ring or wipe a lost Bollard; and a CI test refuses
   anything shaped like a key in the shipped sources.
 
 ## Where it is
