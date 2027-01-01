@@ -1,7 +1,7 @@
 # Bollard
 
 <p align="center">
-  <img src="images/four-screens.png" width="100%" alt="Four Bollard screens on a Galaxy S25-sized phone: the sleep screen with the clock and 5 in the digest; the digest glance card; the digest as one line per person or thing, with an urgent favourite's missed call at the top; and a spoken answer from Ask. Below each panel are the seven keys">
+  <img src="images/four-screens.png" width="100%" alt="Four Bollard screens: the digest, with six people on a page, two lines each, and a favourite's missed call marked at the top; an opened line, with Open, Call and Done as words to tap; the end of the digest, which says how much app noise was set aside; and a note. Below each panel are the seven keys">
 </p>
 
 **A home screen for Android that turns a smartphone into a calm, sleep-first device:** a
@@ -25,19 +25,22 @@ The ideas behind it: pull, never push; finite by default; hands before eyes; peo
   a group chat is one line, a favourite is one line across every app, and a feed's three hundred
   posts are a few lines. Everything except favourites can be held off the phone's own shade until
   you choose to look.
+- **Keys or touch.** Tap a person to open them, tap *Open*, *Call* or *Done*, or swipe to turn a page.
+  Six people fit on a page, the list always ends, and app noise is folded away as a count.
 - **Favourites break through** with a vibration. So do a few rules for real emergencies: a second
   missed call from the same person within minutes, the same person trying again, or an emergency
   word in a one-to-one message. Unsure cases stay in the digest with the reason on the line.
 - **Glance cards** on the sleep screen: the next calendar event, what is waiting in the digest, and
   this week's counts.
+- **Today's tasks**, if you want them: up to five from the
+  [Eisenhower Matrix](https://willtoforge.com/eisenhower-matrix/) app on the same phone, overdue first.
 - **Notes**, kept on the phone and optionally written as Markdown files into a folder you pick,
   such as an Obsidian vault.
 - **Ask**: one short answer from Mistral, Anthropic, or any OpenAI-compatible endpoint. The key
   stays on the phone.
 - **The quiet switch** at the top sets the phone's real Do not disturb mode.
 
-<sub>Bollard's own screens at Galaxy S25 size, rendered from the app's code with made-up
-notifications.</sub>
+<sub>Bollard's own screens, rendered from the app's code with made-up notifications.</sub>
 
 ## Two phones
 
@@ -76,10 +79,12 @@ flowchart LR
 - **The break-glass rules are tested against a labelled set** of staged notifications on every
   build: 73 cases, every real emergency caught (recall 1.00), precision 0.90. An optional model
   step can look only at the unsure cases, and can raise one but never hold anything back.
-- **Simulated users.** Ten scripted personas (a family favourite, a group chat, feed apps flooding,
-  calls and alarms, odd notifications, Ask against a fake model, voice with no speech service)
-  press Bollard's real keys on Android 15 and Android 10 emulators, with fake apps posting the
-  notifications, and report what broke.
+- **Simulated users.** More than twenty-five scripted personas (a family favourite, a group chat, feed
+  apps flooding, calls and alarms, odd notifications, Ask against a fake model, voice with no speech
+  service) press Bollard's real keys on Android 15 and Android 10 emulators, with fake apps posting
+  the notifications, and report what broke.
+- **Other people's messages stay private.** A model may sort or shorten a notification only if it runs on
+  the phone or on your own private network, never in the cloud.
 - **Model output is never trusted.** Summaries are kept only if they are shorter than the message,
   hold no link or address, and show no prompt-injection phrasing; a hostile model's line found on a
   real phone was fixed and retested the same day.
